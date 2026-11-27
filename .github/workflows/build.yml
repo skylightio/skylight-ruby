@@ -47,7 +47,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-4.0-default-${{ hashFiles('Gemfile.lock') }}"
@@ -95,7 +95,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-3.2-rails-7.2.x-${{ hashFiles('gemfiles/rails-7.2.x/Gemfile.lock')
@@ -150,7 +150,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-3.2-elasticsearch-${{ hashFiles('gemfiles/elasticsearch/Gemfile.lock')
@@ -195,7 +195,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-3.1-sidekiq-5.x-${{ hashFiles('gemfiles/sidekiq-5.x/Gemfile.lock')
@@ -240,7 +240,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-4.0-sidekiq-7.x-${{ hashFiles('gemfiles/sidekiq-7.x/Gemfile.lock')
@@ -285,7 +285,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-3.2-graphql-2.0.17-${{ hashFiles('gemfiles/graphql-2.0.17/Gemfile.lock')
@@ -333,7 +333,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-3.1-rails-7.2.x-${{ hashFiles('gemfiles/rails-7.2.x/Gemfile.lock')
@@ -379,7 +379,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-3.2-rails-7.2.x-${{ hashFiles('gemfiles/rails-7.2.x/Gemfile.lock')
@@ -424,7 +424,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-3.3-rails-7.2.x-${{ hashFiles('gemfiles/rails-7.2.x/Gemfile.lock')
@@ -469,7 +469,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-3.4-rails-8.0.x-${{ hashFiles('gemfiles/rails-8.0.x/Gemfile.lock')
@@ -516,7 +516,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-4.0-rails-edge-${{ hashFiles('gemfiles/rails-edge/Gemfile.lock')
@@ -562,7 +562,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-4.0-sinatra-2.x-${{ hashFiles('gemfiles/sinatra-2.x/Gemfile.lock')
@@ -608,7 +608,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-4.0-sinatra-edge-${{ hashFiles('gemfiles/sinatra-edge/Gemfile.lock')
@@ -655,7 +655,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-3.1-grape-2.x-${{ hashFiles('gemfiles/grape-2.x/Gemfile.lock')
@@ -701,7 +701,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-4.0-grape-2.x-${{ hashFiles('gemfiles/grape-2.x/Gemfile.lock')
@@ -746,7 +746,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-4.0-grape-3.x-${{ hashFiles('gemfiles/grape-3.x/Gemfile.lock')
@@ -837,7 +837,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-4.0-grape-edge-${{ hashFiles('gemfiles/grape-edge/Gemfile.lock')
@@ -882,7 +882,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-3.1-sequel-4-${{ hashFiles('gemfiles/sequel-4/Gemfile.lock')
@@ -927,7 +927,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-4.0-sequel-5-${{ hashFiles('gemfiles/sequel-5/Gemfile.lock')
@@ -973,7 +973,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-3.1-ams-0.9.x-${{ hashFiles('gemfiles/ams-0.9.x/Gemfile.lock')
@@ -1018,7 +1018,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-4.0-ams-0.10.x-${{ hashFiles('gemfiles/ams-0.10.x/Gemfile.lock')
@@ -1064,7 +1064,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-4.1-default-${{ hashFiles('Gemfile.lock') }}"
@@ -1112,7 +1112,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -yq sqlite3 libsqlite3-dev
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-4.1-rails-edge-${{ hashFiles('gemfiles/rails-edge/Gemfile.lock')
@@ -1154,7 +1154,7 @@ jobs:
       with:
         ruby-version: '3.1'
     - name: Setup cache (bundler)
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: "${{ github.workspace }}/vendor/bundle"
         key: "${{ runner.os }}-gems-3.1-rails-7.2.x-${{ hashFiles('gemfiles/rails-7.2.x/Gemfile.lock')
